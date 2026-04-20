@@ -1,0 +1,45 @@
+{
+  "inventaris": [
+    {
+      "id": "BRG-0001",
+      "nama": "Mata Widya",
+      "kondisi": "Baru",
+      "harga": 85000,
+      "masuk": 500,
+      "keluar": 100
+    },
+    {
+      "id": "BRG-0002",
+      "nama": "Pompa Oli",
+      "kondisi": "Bekas",
+      "harga": 1200000,
+      "masuk": 5,
+      "keluar": 2
+    },
+    {
+      "id": "BRG-0003",
+      "nama": "Motor Orbit",
+      "kondisi": "Baru",
+      "harga": 3200000,
+      "masuk": 8,
+      "keluar": 8
+    },
+    {
+      "id": "BRG-0004",
+      "nama": "hose",
+      "kondisi": "Baru",
+      "harga": 650000,
+      "masuk": 20,
+      "keluar": 7
+    },
+    {
+      "id": "BRG-0005",
+      "nama": "water swifel",
+      "kondisi": "Bekas",
+      "harga": 250000,
+      "masuk": 12,
+      "keluar": 5
+    }
+  ],
+  "idCounter": 6
+}
